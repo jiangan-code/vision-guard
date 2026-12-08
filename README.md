@@ -1,3 +1,8 @@
+> [!NOTE]
+> **项目说明与开源协议声明（MIT License）**
+> 本仓库（`vision-guard`）是基于上游开源项目 [`kunchenguid/vision`](https://github.com/kunchenguid/vision) 整理的方便上手打包版，用于配合视频教程《像工程师一样维护项目》快速体验：从仓库历史 PR / commit 中提炼可测试的 `VISION.md` 边界文档。
+> 本仓库完整保留上游全部源码与原始 [LICENSE](./LICENSE)（MIT License, Copyright (c) 2026 kunchenguid），未对核心实现做功能修改，特此向原作者致谢。
+
 <h1 align="center">/vision</h1>
 
 <p align="center">
