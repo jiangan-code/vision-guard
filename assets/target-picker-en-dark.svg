@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 236" width="100%" role="img" aria-label="/vision picks where the vision lives: VISION.md or the Vision section of STRATEGY.md">
+  <defs>
+    <pattern id="dot-grid-t-dark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="0.8" fill="#30363D" opacity="0.5"/>
+    </pattern>
+    <marker id="arrow-t-dark" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 6 4 L 1 6.5" fill="none" stroke="#484F58" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="235" rx="12" fill="#0D1117" stroke="#21262D" stroke-width="1"/>
+  <rect x="1" y="1" width="958" height="234" rx="11.5" fill="url(#dot-grid-t-dark)"/>
+
+  <text x="28" y="32" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#6E7681">TARGET · WHERE THE VISION LIVES</text>
+  <text x="932" y="32" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#6E7681">repo root on the default branch · first match decides</text>
+
+  <!-- Converging tracks -->
+  <path d="M 478 77 C 565 77, 590 137, 680 137" fill="none" stroke="#484F58" stroke-width="1.2"/>
+  <path d="M 478 137 L 680 137" fill="none" stroke="#484F58" stroke-width="1.2" marker-end="url(#arrow-t-dark)"/>
+  <path d="M 478 197 C 565 197, 590 137, 680 137" fill="none" stroke="#484F58" stroke-width="1.2"/>
+
+  <g>
+    <circle r="2.3" fill="#D0D7DE" opacity="0.88"><animateMotion dur="3.2s" begin="-0.510s" repeatCount="indefinite" path="M 478 77 C 565 77, 590 137, 680 137" /></circle>
+    <circle r="1.6" fill="#D0D7DE" opacity="0.45"><animateMotion dur="3.2s" begin="-0.585s" repeatCount="indefinite" path="M 478 77 C 565 77, 590 137, 680 137" /></circle>
+    <circle r="1.0" fill="#D0D7DE" opacity="0.18"><animateMotion dur="3.2s" begin="-0.660s" repeatCount="indefinite" path="M 478 77 C 565 77, 590 137, 680 137" /></circle>
+    <circle r="2.3" fill="#D0D7DE" opacity="0.88"><animateMotion dur="3.2s" begin="-1.560s" repeatCount="indefinite" path="M 478 137 L 680 137" /></circle>
+    <circle r="1.6" fill="#D0D7DE" opacity="0.45"><animateMotion dur="3.2s" begin="-1.635s" repeatCount="indefinite" path="M 478 137 L 680 137" /></circle>
+    <circle r="1.0" fill="#D0D7DE" opacity="0.18"><animateMotion dur="3.2s" begin="-1.710s" repeatCount="indefinite" path="M 478 137 L 680 137" /></circle>
+    <circle r="2.3" fill="#D0D7DE" opacity="0.88"><animateMotion dur="3.2s" begin="-2.610s" repeatCount="indefinite" path="M 478 197 C 565 197, 590 137, 680 137" /></circle>
+    <circle r="1.6" fill="#D0D7DE" opacity="0.45"><animateMotion dur="3.2s" begin="-2.685s" repeatCount="indefinite" path="M 478 197 C 565 197, 590 137, 680 137" /></circle>
+    <circle r="1.0" fill="#D0D7DE" opacity="0.18"><animateMotion dur="3.2s" begin="-2.760s" repeatCount="indefinite" path="M 478 197 C 565 197, 590 137, 680 137" /></circle>
+  </g>
+
+  <g>
+    <rect x="28" y="52" width="450" height="50" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="42" y="71" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="0.05em" fill="#6E7681">01 · VISION.MD EXISTS</text>
+    <text x="462" y="71" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#F0F6FC">VISION.md</text>
+    <text x="42" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#9BA3AE">The whole file is the vision; STRATEGY.md is background only</text>
+  </g>
+  <g>
+    <rect x="28" y="112" width="450" height="50" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="42" y="131" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="0.05em" fill="#6E7681">02 · STRATEGY.MD ONLY</text>
+    <text x="462" y="131" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#F0F6FC">STRATEGY.md § Vision</text>
+    <text x="42" y="150" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#9BA3AE">Writes only its Vision section, adding one if missing</text>
+  </g>
+  <g>
+    <rect x="28" y="172" width="450" height="50" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+    <text x="42" y="191" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600" letter-spacing="0.05em" fill="#6E7681">03 · NEITHER</text>
+    <text x="462" y="191" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#F0F6FC">new STRATEGY.md</text>
+    <text x="42" y="210" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10.5" fill="#9BA3AE">Holds just the title and the Vision section, no frontmatter</text>
+  </g>
+
+  <!-- The single alignment surface -->
+  <g>
+    <rect x="680" y="82" width="252" height="110" rx="10" fill="#13231B" stroke="#264A37" stroke-width="1.2"/>
+    <circle cx="702" cy="110" r="4.5" fill="#4E9A6F">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="714" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="14" font-weight="600" fill="#F0F6FC">One alignment surface</text>
+    <text x="702" y="140" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="11" fill="#9BA3AE">Reviewers accept or resist from it alone</text>
+    <rect x="694" y="154" width="224" height="24" rx="5" fill="#161B22" stroke="#264A37" stroke-width="0.9"/>
+    <text x="806" y="169.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Segoe UI', sans-serif" font-size="10" fill="#4E9A6F">other text untouched · dedupe on your yes</text>
+  </g>
+</svg>

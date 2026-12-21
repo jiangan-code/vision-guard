@@ -1,163 +1,145 @@
-> [!NOTE]
-> **项目说明与开源协议声明（MIT License）**
-> 本仓库（`vision-guard`）是基于上游开源项目 [`kunchenguid/vision`](https://github.com/kunchenguid/vision) 整理的方便上手打包版，用于配合视频教程《像工程师一样维护项目》快速体验：从仓库历史 PR / commit 中提炼可测试的 `VISION.md` 边界文档。
-> 本仓库完整保留上游全部源码与原始 [LICENSE](./LICENSE)（MIT License, Copyright (c) 2026 kunchenguid），未对核心实现做功能修改，特此向原作者致谢。
-
-<h1 align="center">/vision</h1>
-
 <p align="center">
-  <a href="https://agentskills.io"
-    ><img
-      alt="Agent Skills"
-      src="https://img.shields.io/badge/Agent%20Skills-package-blue?style=flat-square"
-  /></a>
-  <a href="LICENSE"
-    ><img
-      alt="License"
-      src="https://img.shields.io/badge/license-MIT-green?style=flat-square"
-  /></a>
-  <a href="https://x.com/kunchenguid"
-    ><img
-      alt="X"
-      src="https://img.shields.io/badge/X-@kunchenguid-black?style=flat-square"
-  /></a>
-  <a href="https://discord.gg/Wsy2NpnZDu"
-    ><img
-      alt="Discord"
-      src="https://img.shields.io/discord/1439901831038763092?style=flat-square&label=discord"
-  /></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-banner-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-banner-zh.svg" />
+    <img src="./assets/hero-banner-zh.svg" alt="vision-guard — 从合并历史提炼、经过压力测试的项目愿景" width="100%" />
+  </picture>
 </p>
 
-<h3 align="center">What does your project refuse to become?</h3>
-
 <p align="center">
-  <a href="https://youtu.be/X3bhjQbxnMg"><b>▶ Watch the video</b></a>
+  <strong>简体中文</strong> · <a href="./README.en.md">English</a>
 </p>
 
-Your repo has values. They are in the two hundred PRs you merged, the features
-you quietly declined, the bug you fixed at the root instead of the symptom.
-They are just not written down - so every contributor, every coding agent, and
-every future you re-litigates them from scratch.
+<p align="center">
+  <a href="https://agentskills.io"><img alt="Agent Skills" src="https://img.shields.io/badge/Agent%20Skills-package-2F6F4E?style=flat-square" /></a>
+  <a href="#运行条件"><img alt="Harness" src="https://img.shields.io/badge/harness-any-52525B?style=flat-square" /></a>
+  <a href="./LICENSE"><img alt="License" src="https://img.shields.io/badge/license-MIT-52525B?style=flat-square" /></a>
+</p>
 
-**vision** is an [Agent Skill](https://agentskills.io) that mines what you
-actually build, drafts your project's vision as a testable acceptance policy, then
-stress-tests it with hard hypotheticals - tempting-but-off-mission features,
-principle collisions, slippery slopes - whose answers only you can give. You
-answer them on an interactive review board, and the reasoning behind each
-verdict is reflected in the writing, until the vision is sufficient on its
-own for an accept/resist test.
+---
 
-The vision goes in VISION.md when your repo already has one. Otherwise it goes
-in a Vision section of STRATEGY.md, created if missing. The skill writes only
-that section and leaves every other section alone; where another section
-repeats the vision, it proposes a pointer or deletion and applies it only on
-your yes.
+你的仓库其实有价值观：它们藏在你合并过的两百个 PR 里，藏在你悄悄拒掉的功能里，藏在那个你从根上而不是从症状上修掉的 bug 里。只是它们从没被写下来——于是每个贡献者、每个编码 agent、以及未来的你，都要从头再争论一遍。
 
-- **Evidence over vibes** - every principle cites real merged PRs or commits;
-  generic engineering virtues are banned. If your history is unreadable, the
-  skill refuses rather than inventing your values.
-- **Stress-tested, not brainstormed** - 8-12 fault-line hypotheticals per
-  vision, both sides steelmanned; if your answer is predictable, the question
-  gets replaced.
-- **A house-style review surface** - the package ships a stylesheet and a
-  board template the agent fills rather than rewrites: black ink on white
-  paper set like literature, your full latest draft always visible,
-  hypotheticals dealt one at a time from a stack of cards; a verdict flips the
-  card and reveals the next.
-- **One alignment surface** - the vision (VISION.md, or the Vision section of
-  STRATEGY.md) is what a reviewer uses; board
-  transcripts stay ephemeral and are never committed next to the vision.
+`/vision` 是一个 [Agent Skill](https://agentskills.io)：它从你**真正合并过的东西**里挖出证据，把项目愿景起草成一份**可测试的验收策略**，再用一组只有你能回答的假设情境给它做压力测试——看似诱人却偏离使命的功能、原则之间的冲突、一步步滑坡的提议。你在交互式审阅看板上逐张裁决，每个裁决背后的理由都会写回正文，直到这份愿景**单独拿出来**就足以判断一项改动该接受还是该拒绝。
 
-For what the result looks like, see
-[firstmate's VISION.md](https://github.com/kunchenguid/firstmate/blob/main/VISION.md) -
-produced by exactly this process.
+| 特性 | 说明 |
+| :--- | :--- |
+| **证据优先** | 每条原则都引用真实合并的 PR 或 commit，空泛的工程美德一律不写；读不到历史就停下，绝不编造你的价值观。 |
+| **压力测试，而非头脑风暴** | 每份愿景 8-12 个断层线假设，正反两方都做最强论证；如果你的答案能被猜到，这个问题就会被换掉。 |
+| **自带审阅看板** | 包内附带样式表和看板模板，agent 只填空、不改样式：白纸黑字的排版，最新草稿始终完整可见，假设像一叠卡片逐张发出，裁决后翻到下一张。 |
+| **唯一对齐面** | 评审只看这一份愿景（`VISION.md`，或 `STRATEGY.md` 的 Vision 小节）；看板记录只是临时产物，绝不和愿景一起提交。 |
+| **只动自己那一节** | 写进 `STRATEGY.md` 时只改 Vision 小节，其余内容逐字不动；别处重复的表述只提议删除或改成指针，经你同意才改。 |
 
-## Quick Start
+产出效果可以参考 [firstmate 的 VISION.md](https://github.com/kunchenguid/firstmate/blob/main/VISION.md)——正是用这套流程写成的。完整的 agent 约定见 [`skills/vision/SKILL.md`](./skills/vision/SKILL.md)。
+
+---
+
+## 工作原理
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pipeline-flow-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pipeline-flow-zh.svg" />
+    <img src="./assets/pipeline-flow-zh.svg" alt="/vision 流程图：学习范式、选定落点、挖掘证据、起草愿景、设计假设、看板裁决，最终得到作者批准的愿景文档" width="100%" />
+  </picture>
+</p>
+
+1. **Pattern 学习范式**：先掌握愿景的固定结构——身份开场（"X 存在是为了……，它只拥有一件事：……"）、3-6 个原则小节、明确的非目标，以及一对"何时该接受 / 何时该拒绝"的测试。
+2. **Target 选定落点**：在默认分支根目录找 `VISION.md`，没有就用 `STRATEGY.md` 的 Vision 小节（见下文"愿景写在哪里"）。
+3. **Evidence 挖掘证据**：读 README、架构、测试纪律，再通过 `gh` / `gh-axi` 浏览作者合并的 PR（拿不到 PR 时退回默认分支的 git 提交历史），整理出一张"价值观 → 证据"的私有清单。
+4. **Draft 起草愿景**：每一行都要能对应到证据清单，长度控制在 40-70 行，声明式现在时，不写路线图和营销腔。
+5. **What-ifs 设计假设**：针对草稿的断层线提出 8-12 个具体改动提议，每个都引用它考验的那条原则，并把正反两方都论证到最强。
+6. **Review 看板裁决**：通过 `npx -y lavish-axi` 打开审阅看板，你逐张裁决；agent 把每个裁决变成草稿里一处具名修改并回复变更记录，循环直到你批准。
+
+如果仓库**已经有愿景**，流程进入**增量模式**：现有愿景就是已批准的基线，只针对它之后出现的新证据，逐条提出可以独立接受的修改，绝不另写一份竞争文档。如果仓库里还留着 `VISION-ANSWERS.md` 这类答案文件，起草前会先把其中的理由并入愿景，然后删除该文件及所有指向它的链接。agent 不会替你批准，也不会把沉默当成同意。
+
+---
+
+## 安装
 
 ```sh
-# install (global recommended)
-$ npx skills add kunchenguid/vision -g
+# 全局安装（推荐）
+npx skills add jiangan-code/vision-guard -g
+```
 
-# in your agent, inside the target repo
+以 [`npx skills`](https://github.com/vercel-labs/skills) 包的形式发布，安装后在 agent 里以 `/vision` 调用。
+
+### 运行条件
+
+- 能读取目标仓库及其历史：可用时通过 `gh` 或 `gh-axi` 读取已合并 PR，否则退回默认分支的 git 提交历史。
+- 审阅看板运行在 [lavish-axi](https://www.npmjs.com/package/lavish-axi) 上，直接通过 `npx -y lavish-axi` 启动——无需安装；只有启动本身失败时才会报告阻塞。
+- 任意 harness 均可：不依赖特定宿主的 agent 工具。
+
+---
+
+## 快速上手
+
+```sh
+# 在你的 agent 里、目标仓库目录下
 /vision
-# or: /vision owner/repo
+
+# 或者指定仓库
+/vision owner/repo
 ```
 
-## What it needs
+| 调用方式 | 示例 |
+| :--- | :--- |
+| 斜杠命令 | `/vision`（在仓库内）或 `/vision owner/repo` |
+| 自然语言 | "帮我给这个项目写一份 vision" |
 
-- Read access to the repo and its history: merged PRs via `gh` or `gh-axi`
-  when accessible, falling back to default-branch git commit history
-  otherwise.
-- The review board runs on [lavish-axi](https://www.npmjs.com/package/lavish-axi),
-  launched directly through `npx -y lavish-axi` - nothing to install; a
-  blocker is reported only if the launch itself fails.
-- Any harness: no host-specific agent tools.
+当你要求编写、完善或压力测试项目愿景、贡献验收标准时，agent 应当自动调用它。
 
-## How It Works
+---
 
-```
-repo + author
-      │
-      ▼
-┌───────────────────┐
-│ learn the pattern │  exemplar visions · anatomy · voice
-└─────────┬─────────┘
-          ▼
-┌───────────────────┐
-│ existing vision?  │  yes → delta mode; migrate any answers file
-│                   │  target: VISION.md if present, else STRATEGY.md's Vision section
-└─────────┬─────────┘
-          ▼
-┌───────────────────┐
-│ mine evidence     │  repo analysis · merged PRs or commit history · evidence sheet
-└─────────┬─────────┘
-          ▼
-┌───────────────────┐
-│ draft             │  identity · principles · non-goals · aligns/resisted tests
-└─────────┬─────────┘
-          ▼
-┌───────────────────┐
-│ hypotheticals     │  8-12 fault-line proposals, both sides steelmanned
-└─────────┬─────────┘
-          ▼
-┌───────────────────┐
-│ review board      │  card-stack verdicts → fold reasoning into draft → approval
-└─────────┬─────────┘
-          ▼
-  VISION.md, or the Vision section of STRATEGY.md
-```
+## 愿景写在哪里
 
-## Usage
+`/vision` 只看默认分支根目录下这两个文件名，自上而下，第一个命中即决定：
 
-| Invoke | Example |
-| ------ | ------- |
-| Slash | `/vision` (in repo) or `/vision owner/repo` |
-| Natural language | "help me write a vision for this project" |
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/target-picker-zh-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/target-picker-zh.svg" />
+    <img src="./assets/target-picker-zh.svg" alt="愿景落点：VISION.md 已存在则写整个文件；只有 STRATEGY.md 则写其 Vision 小节；两者都没有则新建 STRATEGY.md" width="100%" />
+  </picture>
+</p>
 
-The agent should auto-invoke when asked to write, refine, or stress-test a
-project vision or contribution-acceptance criteria.
+- **`VISION.md` 已存在**：整个文件就是愿景文档；如果同时有 `STRATEGY.md`，只把它当背景证据读，不编辑、也不提修改建议。
+- **只有 `STRATEGY.md`**：愿景是它的 `## Vision` 小节；没有这一节就在标题块之后、第一个其他 `##` 小节之前新增，其余内容不移动。
+- **两者都没有**：新建 `STRATEGY.md`，只包含 `# {project} Strategy` 标题和 Vision 小节，不加 frontmatter。
 
-## Package layout
+写入 `STRATEGY.md` 时，草稿的标题整体降一级（`# Vision` 变成 `## Vision`），并在小节第一行写入 `<!-- vision: author-approved YYYY-MM-DD -->` 批准标记。写入之前，agent 会逐条列出其他小节里与愿景重复的表述，给出最小改动（删除或改成一行指针），只应用你同意的那几条。
+
+---
+
+## 包结构
 
 ```
 skills/vision/
-  SKILL.md                   # the complete agent contract, self-contained
+  SKILL.md                   # 完整的 agent 约定，自包含
   assets/
-    review.css               # the house-style review surface, used as-is
-    review-template.html     # the board template; agents fill slots, never restyle
+    review.css               # 审阅看板的固定样式，原样使用
+    review-template.html     # 看板模板；agent 只填空，不改样式
 ```
 
-Ships as an [`npx skills`](https://github.com/vercel-labs/skills) package.
+---
 
-## Development
+## 本地开发
 
 ```sh
-# edit the skill
+# 编辑 skill
 $EDITOR skills/vision/SKILL.md
 
-# smoke-test discovery locally
+# 本地冒烟测试：确认 skill 能被发现
 npx skills add ./ -l
 
-# install from this checkout
+# 从当前检出安装
 npx skills add ./ -g -y
 ```
+
+README 里的动图是 `assets/` 下的 SVG（含 SMIL 动画），分简体中文 / 英文和浅色 / 深色四个版本，GitHub 会按访问者的主题自动切换。
+
+---
+
+## 致谢
+
+本仓库基于上游开源项目 [vision](https://github.com/kunchenguid/vision)（[MIT License](./LICENSE)）整理构建，特此向原作者致谢。
